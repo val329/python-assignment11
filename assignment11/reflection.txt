@@ -1,0 +1,12 @@
+Differences between static and interactive visualizations.
+Interactive visualizations allow to dynamically change the data to produce results
+Interactive visualizations require an html template
+
+Advantages of using dashboards for real-time data exploration
+Using dashboards on the dataset allows to discover patterns in the data that are hard to notice from raw data
+Dashboard visualizations help to make predictions based on the past data
+Visualizations help discover relationships or absence of relationships between data dimensions
+
+Explain how interactive tools like Plotly can improve data communication in professional settings
+Plotly presets are a quick way to discover the patterns, relationships and trends in an unfamiliar dataset
+Visualization tools might help catch errors in the data cleaning/calculations by highlighting outliers
